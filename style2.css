@@ -1,8 +1,10 @@
-body {
-    color: crimson;
+h1 {
+    font-size: 2em:
 }
-
-h1 {font-size: 2em:
+th {
+    background-color: lightgray;
+    font-weight: bold;
+    padding: 10px;
+    border: 1px solid black;
 }
-
 
