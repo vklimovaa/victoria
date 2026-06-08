@@ -1,5 +1,8 @@
 h1 {
-    font-size: 2em:
+    font-family: 'Times New Roman', serif;
+    color: purple;
+    text-align: left;
+    font-size: 2em;
 }
 th {
     background-color: lightgray;
@@ -7,4 +10,3 @@ th {
     padding: 10px;
     border: 1px solid black;
 }
-
